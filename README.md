@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=200&section=header&text=Phan%20Van%20Tai&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Network%20%26%20System%20Engineer%20%C2%B7%20Infrastructure%20Automation%20%C2%B7%20AI%20Agents&descAlignY=58&descSize=16" width="100%" alt="Phan Van Tai Header"/>
+<img src="https://raw.githubusercontent.com/PHtai16/PHtai16/main/assets/header.svg" width="100%" alt="Phan Van Tai Header"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Network+%26+System+Engineer+%7C+Cisco+%C2%B7+MikroTik+%C2%B7+FortiGate;Infrastructure+Automation+%7C+Python+%C2%B7+Jinja2+%C2%B7+Bash+%C2%B7+NetBox;AI+Agent+Engineering+%7C+Multi-Agent+Systems+%7C+MCP+%C2%B7+Guardrails;Information+Security+Student+%40+HCMUTE+(Class+of+2027)" alt="Typing SVG"/>
